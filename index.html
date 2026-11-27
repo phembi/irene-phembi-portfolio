@@ -1,1 +1,156 @@
 <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Irene Phembi Pitiko – Product work</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#EDF0F3; --ink:#18212B; --muted:#55606C; --rule:#C5CCD4; --accent:#1F4FD1; --link:#1F4FD1;
+  color-scheme: light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){ --bg:#12171D; --ink:#E7ECF1; --muted:#9AA5B1; --rule:#2B343E; --accent:#7FA0FF; --link:#8FAAFF; color-scheme: dark; }
+}
+:root[data-theme="dark"]{ --bg:#12171D; --ink:#E7ECF1; --muted:#9AA5B1; --rule:#2B343E; --accent:#7FA0FF; --link:#8FAAFF; color-scheme: dark; }
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:46rem;margin:0 auto;padding:4rem 1.5rem 3rem}
+h1,h2{font-family:"Newsreader",Georgia,"Times New Roman",serif;font-weight:400;margin:0}
+h1{font-size:clamp(2.1rem,6vw,3.1rem);line-height:1.12;letter-spacing:-.01em;max-width:20ch}
+.name{margin:0 0 1.5rem;color:var(--muted);font-weight:500}
+.intro{margin:1.5rem 0 0;max-width:36rem;color:var(--muted)}
+.projects{margin:3.5rem 0 0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.project{display:grid;grid-template-columns:10rem 1fr;gap:.5rem 2rem;padding:1.75rem 0;border-bottom:1px solid var(--rule)}
+.meta{color:var(--muted);font-size:.95rem;line-height:1.5}
+.meta strong{display:block;color:var(--ink);font-weight:500}
+h2{font-size:1.65rem;line-height:1.2;font-weight:600}
+.what{margin:.35rem 0 .75rem}
+.project ul{margin:0;padding-left:1.1rem}
+.project li{margin:.25rem 0}
+a{color:var(--link);text-underline-offset:.2em}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.case{margin:3.5rem 0 0;max-width:38rem}
+.case h2{font-size:2rem}
+.case h3{font-family:"Newsreader",Georgia,"Times New Roman",serif;font-weight:600;font-size:1.3rem;margin:2rem 0 .4rem}
+.case p{margin:.5rem 0}
+.case ul{margin:.5rem 0;padding-left:1.1rem}
+.case li{margin:.4rem 0}
+.case .role{color:var(--muted)}
+.contact{margin:2.5rem 0 0;color:var(--muted)}
+.contact p{margin:.25rem 0}
+@media (max-width:40rem){
+  main{padding-top:2.5rem}
+  .project{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<main>
+  <p class="name">Irene Phembi Pitiko</p>
+  <h1>I build and test marketplace and B2B software products.</h1>
+  <p class="intro">Product manager and Computer Science graduate based in Abuja, Nigeria. Below are the products I have led, co-founded or built, newest first. I can share screens and a longer write-up for any of them on request.</p>
+
+  <ol class="projects">
+    <li class="project">
+      <div class="meta"><strong>Founder and product lead</strong>August 2026 to present</div>
+      <div>
+        <h2>Volunary</h2>
+        <p class="what">A two-sided platform that matches Nigerian students and graduates with NGO and government volunteering opportunities.</p>
+        <ul>
+          <li>Ran user-validation research with students and organisations before building.</li>
+          <li>Defined the MVP: opportunity discovery, application matching, manual organisation approval, and contribution records that the volunteer counter-signs.</li>
+          <li>Reached 100+ participants and 6 organisations on the waitlist through founder-led content.</li>
+          <li><a href="#volunary">Read the case study</a> or <a href="https://volunary.com">visit the live waitlist site</a></li>
+        </ul>
+      </div>
+    </li>
+    <li class="project">
+      <div class="meta"><strong>Co-founder</strong>March 2024 to January 2026</div>
+      <div>
+        <h2>Express Tank</h2>
+        <p class="what">A B2B fuel-technology SaaS platform for fuel distributors in Nigeria.</p>
+        <ul>
+          <li>Led go-to-market strategy, branding and partnership outreach.</li>
+          <li>Paused in January 2026.</li>
+        </ul>
+      </div>
+    </li>
+    <li class="project">
+      <div class="meta"><strong>Senior project manager and co-founder</strong>April 2024 to December 2025</div>
+      <div>
+        <h2>Rasch Software Solutions</h2>
+        <p class="what">A software services company in Abuja.</p>
+        <ul>
+          <li>Managed project execution, resource allocation and stakeholders using Agile methods, Jira and Trello.</li>
+        </ul>
+      </div>
+    </li>
+    <li class="project">
+      <div class="meta"><strong>Product manager, part-time</strong>August 2023 to July 2024</div>
+      <div>
+        <h2>BULVD</h2>
+        <p class="what">A real estate and short-let marketplace.</p>
+        <ul>
+          <li>Led product delivery with a team of developers, designers and QA, reporting a 25% reduction in development time.</li>
+          <li>Coordinated the launch campaigns.</li>
+        </ul>
+      </div>
+    </li>
+    <li class="project">
+      <div class="meta"><strong>Team lead</strong>2023, Veritas University</div>
+      <div>
+        <h2>Smart Hostel Allocation System</h2>
+        <p class="what">A web application for allocating hostel rooms.</p>
+        <ul>
+          <li>Won two Vice Chancellor's Awards at the 2023 Software Exhibition: Overall Best Project and 1st Place in Web Application Development.</li>
+        </ul>
+      </div>
+    </li>
+    <li class="project">
+      <div class="meta"><strong>Final-year project</strong>2023, Veritas University</div>
+      <div>
+        <h2>Agricultural Product Marketplace Platform</h2>
+        <p class="what">Design and implementation of a marketplace platform, written up as a case study of SDG 2, 5 and 8.</p>
+      </div>
+    </li>
+  </ol>
+
+  <section class="case" id="volunary">
+    <h2>Volunary: case study</h2>
+    <p class="role">Founder and product lead. Pre-launch, with the waitlist open.</p>
+
+    <h3>The problem</h3>
+    <p>Students and fresh graduates in Nigeria want volunteering experience but struggle to find opportunities. Organisations that take volunteers need a way to track and verify their contributions for compliance.</p>
+
+    <h3>How I tested it</h3>
+    <p>I ran validation research with both sides, students and organisations, before building anything. It confirmed both problems above. I then opened a waitlist: my first public post, shared through my own network, brought in over 60 signups in 42 hours. Because that audience already knew me, I read it as early interest, not proof of demand. The waitlist now has 100+ participants and 6 organisations.</p>
+
+    <h3>What I decided</h3>
+    <ul>
+      <li><strong>Applications only.</strong> Organisations cannot browse or search volunteers. Volunteers apply to opportunities, and there is no volunteer directory.</li>
+      <li><strong>Manual approval of organisations.</strong> Each organisation is reviewed by an admin before it can publish opportunities.</li>
+      <li><strong>Counter-signed records.</strong> The organisation submits a contribution record and the volunteer confirms or disputes it, so neither side verifies alone.</li>
+      <li><strong>A journal after each match.</strong> Volunteers document what they did, which gives them a portfolio of real contributions.</li>
+      <li><strong>A small MVP.</strong> Discovery, matching with accept or decline, and compliance-oriented time tracking, built as native iOS and Android apps by a single developer.</li>
+      <li><strong>Free for volunteers and NGOs.</strong> Revenue comes later, from corporate CSR reporting and government licensing, once the product is validated.</li>
+    </ul>
+
+    <h3>Where it stands</h3>
+    <p>The waitlist site is live and I am building the MVP. Next, I am recruiting beta users and team members through short-form video.</p>
+    <p><a href="https://volunary.com">volunary.com</a></p>
+  </section>
+
+  <div class="contact">
+    <p>Email: <a href="mailto:irenepitiko@gmail.com">irenepitiko@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/irene-pitiko">linkedin.com/in/irene-pitiko</a></p>
+  </div>
+</main>
+</body>
+</html>
